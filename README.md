@@ -35,3 +35,6 @@ npx create-next-app@latest
 ```bash
 npm install gsap
 ```
+
+<img width="1882" height="732" alt="image" src="https://github.com/user-attachments/assets/c65113d8-6d8b-47d5-ad37-813ccd0a457c" />
+
